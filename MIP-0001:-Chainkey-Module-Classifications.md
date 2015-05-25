@@ -1,6 +1,9 @@
 # MIP-0001 Chainkey Module Classifications
 
 ````
+MIP:    MIP-0001
+Title:  Chainkey Module Classifications
+Author: Tyler Willis
 Status: Draft
 ````
 
