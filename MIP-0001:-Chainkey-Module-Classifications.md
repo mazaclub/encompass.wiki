@@ -7,11 +7,17 @@ Author: Tyler Willis
 Status: Draft
 ````
 
+## Abstract
+
+This MIP defines a set of types used to classify proposed Chainkey modules based on the amount of change in Encompass required to implement them.
+
+## Motivation
+
 When implementing new currencies via chainkey modules, it's important that the addition causes the least significant effect on the rest of Encompass as possible. Generally, the more modular a chainkey module is, the better.
 
-The following types can be used to classify new chainkey module pull requests. Declaring a PR to be one of these types is appreciated.
-
 ## Types
+
+The following types can be used to classify new chainkey module pull requests. Declaring a PR to be one of these types is encouraged.
 
 **Type A**
 
