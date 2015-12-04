@@ -25,8 +25,9 @@ darkcoin_hash
   * pip 
     - all modules except darkcoin_hash are available via pip
 
+
           apt-get update && apt-get install -y python-pip git
-          pip install ltc_scrypt slowaes ecdsa tlslite qrcode SocksiPy-branch pyasn1 pyasn1_modules 
+          pip install ltc_scrypt slowaes ecdsa tlslite qrcode SocksiPy-branch pyasn1 pyasn1_modules
           git clone https://github.com/vertoe/darkcoin_hash
           cd darkcoin_hash
           python setup.py install
